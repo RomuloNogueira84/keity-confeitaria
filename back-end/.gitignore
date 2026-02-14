@@ -1,0 +1,22 @@
+
+# Maven
+target/
+.m2/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Logs
+*.log
+
+# Build
+build/
+dist/
+*.jar
+*.war

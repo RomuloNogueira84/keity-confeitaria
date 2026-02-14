@@ -1,0 +1,27 @@
+# IDE
+.idea/
+.vscode/
+*.iml
+*.iws
+*.ipr
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Maven
+target/
+.m2/
+*.jar
+*.war
+
+# Logs
+*.log
+logs/
+
+# Database
+*.db
+
+# Build
+build/
+dist/

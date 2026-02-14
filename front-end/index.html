@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Confeitaria Keity Martin</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="header-content">
+                <div class="logo-section">
+                    <h1 class="logo"><i class="fas fa-cake-candles"></i> Keity Martin</h1>
+                    <p class="tagline">Os melhores bolos da região</p>
+                </div>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Form Section -->
+            <section class="form-section">
+                <div class="section-header">
+                    <h2><i class="fas fa-plus-circle"></i> Novo Pedido</h2>
+                </div>
+                <form id="pedidoForm" class="pedido-form">
+                    <div class="form-group">
+                        <label for="nome">
+                            <i class="fas fa-user"></i> Nome do Cliente
+                        </label>
+                        <input 
+                            type="text" 
+                            id="nome" 
+                            placeholder="Digite o nome do cliente" 
+                            required
+                            autocomplete="name"
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="bolo">
+                            <i class="fas fa-cupcake"></i> Tipo de Bolo
+                        </label>
+                        <select id="bolo" required>
+                            <option value="">-- Escolha um bolo --</option>
+                            <option value="Chocolatudo">🍫 Chocolatudo</option>
+                            <option value="Red Velvet">❤️ Red Velvet</option>
+                            <option value="Frutas">🍓 Frutas</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="fatias">
+                            <i class="fas fa-layer-group"></i> Quantidade de Fatias
+                        </label>
+                        <select id="fatias" required>
+                            <option value="">-- Escolha a quantidade --</option>
+                            <option value="30">30 fatias - R$250,00</option>
+                            <option value="35">35 fatias - R$300,00</option>
+                            <option value="40">40 fatias - R$350,00</option>
+                        </select>
+                    </div>
+
+                    <button type="submit" class="btn-submit">
+                        <i class="fas fa-check-circle"></i> Cadastrar Pedido
+                    </button>
+                </form>
+            </section>
+
+            <!-- Message section -->
+            <div id="mensagem" class="mensagem"></div>
+
+            <!-- Pedidos List Section -->
+            <section class="pedidos-section">
+                <div class="section-header">
+                    <h2><i class="fas fa-list"></i> Pedidos Cadastrados</h2>
+                    <span id="contador" class="contador">0</span>
+                </div>
+                <div id="pedidosList" class="pedidos-list"></div>
+            </section>
+        </main>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>&copy; 2026 Confeitaria Keity Martin. Todos os direitos reservados.</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
